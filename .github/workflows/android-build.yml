@@ -8,6 +8,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: RESCUE-HER
 
     steps:
       - name: Checkout repository
@@ -25,6 +28,9 @@ jobs:
       - name: Install Android SDK packages
         run: sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
+      - name: Make Gradle wrapper executable
+        run: chmod +x gradlew
+
       - name: Build APK
         run: ./gradlew assembleDebug
 
@@ -32,4 +38,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: RESCUE-HER-v1.0
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: RESCUE-HER/app/build/outputs/apk/debug/*.apk
