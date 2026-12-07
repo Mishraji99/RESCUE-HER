@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.mishraji.rescueher"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.mishraji.rescueher"
