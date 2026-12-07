@@ -4,6 +4,8 @@
 
 An open-source, privacy-conscious Android personal safety application built with Kotlin and Jetpack Compose. It simplifies emergency communication by allowing users to quickly send SMS alerts and share their GPS location with trusted contacts.
 
+The Android Studio project is in the `RESCUE-HER/` subfolder. Open that folder in Android Studio.
+
 ## Features
 
 * **SOS Emergency Alerts:** Send emergency SMS messages to trusted contacts.
@@ -38,11 +40,11 @@ An open-source, privacy-conscious Android personal safety application built with
    git clone https://github.com/Mishraji99/RESCUE-HER.git
    ```
 2. **Open & Run:**
-   Open the cloned folder in Android Studio, let Gradle sync, and run the app on a connected device or emulator.
+   Open the `RESCUE-HER/` folder in Android Studio, let Gradle sync, and run the app on a connected device or emulator.
    
    *Or build via terminal:*
    ```bash
-   ./gradlew assembleDebug
+   cd RESCUE-HER && ./gradlew assembleDebug
    ```
 
 ## Project Structure
