@@ -38,15 +38,13 @@ The Android Studio project is in the `RESCUE-HER/` subfolder. Open that folder i
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/Mishraji99/RESCUE-HER.git
-   cd RESCUE-HER
    ```
 2. **Open & Run:**
    Open the `RESCUE-HER/` folder in Android Studio, let Gradle sync, and run the app on a connected device or emulator.
    
    *Or build via terminal:*
    ```bash
-   cd RESCUE-HER
-   ./gradlew assembleDebug
+   cd RESCUE-HER && ./gradlew assembleDebug
    ```
 
 ## Project Structure
